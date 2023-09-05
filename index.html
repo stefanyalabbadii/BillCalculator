@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<div>
+    <h3>  Bill Calculator </h3>
+</div>
+<body>
+    <script>
+        let bill=parseFloat(prompt("Enter your bill amount: "));
+        const tax = 0.07;
+        let taxedBill= bill + (bill * tax);
+
+        const tip = 0.15;
+        let tippedBill = taxedBill * tip;
+
+        finalTotal = taxedBill + tippedBill;
+
+        console.log(finalTotal);
+        document.write("Final Total: $" + finalTotal.toFixed(2));
+    </script>
+</body>
+</html>
